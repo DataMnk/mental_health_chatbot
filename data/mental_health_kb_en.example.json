@@ -1,0 +1,24 @@
+[
+  {
+    "id": "anxiety-basics",
+    "name": "Understanding Anxiety",
+    "description": "Anxiety is a natural response that can feel like worry, fear, or unease.",
+    "key_signs": "Restlessness, racing thoughts, difficulty sleeping, muscle tension.",
+    "when_to_seek_help": "Seek support if anxiety lasts several weeks, interferes with daily life, or causes panic attacks.",
+    "severity_note": "Call emergency services if anxiety leads to thoughts of harming yourself or others.",
+    "what_it_is_not": "Not the same as occasional stress or excitement.",
+    "crisis_message": "If you are in immediate danger or feel unsafe, call your local emergency number or a crisis line.",
+    "tags": ["anxiety", "education", "coping"]
+  },
+  {
+    "id": "grounding-tips",
+    "name": "Grounding Techniques",
+    "description": "Grounding techniques bring attention back to the present moment.",
+    "key_signs": "Useful when feeling overwhelmed, dissociated, or anxious.",
+    "when_to_seek_help": "Reach out to a professional if grounding does not reduce distress or episodes become frequent.",
+    "severity_note": "Combine grounding with professional guidance when episodes are intense.",
+    "what_it_is_not": "Not a substitute for therapy or medical care.",
+    "crisis_message": "Contact a trusted person or hotline if coping strategies are not enough.",
+    "tags": ["techniques", "coping", "mindfulness"]
+  }
+]
